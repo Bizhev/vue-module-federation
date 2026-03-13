@@ -1,0 +1,16 @@
+{
+  "name": "vue-module-federation",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:remote": "npm run dev --workspace=packages/remote",
+    "dev:shell": "npm run dev --workspace=packages/shell",
+    "build:remote": "npm run build --workspace=packages/remote",
+    "build:shell": "npm run build --workspace=packages/shell",
+    "build": "npm run build:remote && npm run build:shell",
+    "type-check": "npm run type-check --workspace=packages/remote && npm run type-check --workspace=packages/shell",
+    "lint": "npm run lint --workspace=packages/remote && npm run lint --workspace=packages/shell"
+  }
+}
