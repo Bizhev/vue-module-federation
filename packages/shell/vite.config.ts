@@ -7,6 +7,7 @@ export default defineConfig(({ mode }) => {
   const remoteUrl = env.VITE_REMOTE_URL || 'http://localhost:3001'
 
   return {
+    base: env.VITE_BASE_URL || '/',
     plugins: [
       vue(),
       federation({
