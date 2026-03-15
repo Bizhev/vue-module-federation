@@ -5,7 +5,7 @@
 ![Vite](https://img.shields.io/badge/Vite-5-646cff?logo=vite&logoColor=white)
 ![Module Federation](https://img.shields.io/badge/Module_Federation-vite--plugin-f97316)
 
-**[Live demo](https://bizhev.github.io/vue-module-federation/)**
+**[Live demo](https://dbvex.github.io/vue-module-federation/)**
 
 Monorepo with two independent Vue 3 apps communicating via **Module Federation** — the same architecture used in production at МС ДИАС.
 
@@ -104,4 +104,4 @@ dist/                ← shell app (site root)
 dist/remote/         ← remote app assets including remoteEntry.js
 ```
 
-Shell's production config points to `https://bizhev.github.io/vue-module-federation/remote/assets/remoteEntry.js`.
+Shell's production config points to `https://dbvex.github.io/vue-module-federation/remote/assets/remoteEntry.js`.

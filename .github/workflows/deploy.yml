@@ -46,7 +46,7 @@ jobs:
         run: npm run build
         env:
           VITE_BASE_URL: /vue-module-federation/
-          VITE_REMOTE_URL: https://bizhev.github.io/vue-module-federation/remote
+          VITE_REMOTE_URL: https://dbvex.github.io/vue-module-federation/remote
 
       # Shell dist becomes the Pages root; remote dist goes into /remote/ subpath.
       # This lets the shell fetch remoteEntry.js from the same origin at runtime.
